@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Clear It by HZW</title>
+<meta name="description" content="A five-blade razor and a shelf of grooming for men. By HZW."><meta name="robots" content="noindex"><meta property="og:type" content="website"><meta property="og:url" content="https://babacosmeticspk-ship-it.github.io/clear-it/"><meta property="og:title" content="Clear It by HZW"><meta property="og:description" content="A close shave, taken seriously."><meta property="og:image" content="https://babacosmeticspk-ship-it.github.io/clear-it/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#191816;--mute:#5f5b55;--stone:#c9c6c0;--pale:#e9e7e3;--hot:#e8430f;--line:rgba(25,24,22,.16)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0;text-wrap:balance}h1,h2{font-weight:500;letter-spacing:-.045em;line-height:1}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}img{display:block;width:100%;height:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:99px;background:var(--ink);color:#fff;font-weight:600;font-size:16px;text-decoration:none;transition:background .25s,transform .25s}
+.btn:hover{background:var(--hot)}.btn:active{transform:scale(.97)}.btn.ghost{background:rgba(255,255,255,.5);color:var(--ink)}.btn.ghost:hover{background:#fff}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.nav{position:fixed;z-index:30;top:16px;left:50%;translate:-50% 0;display:flex;align-items:center;gap:4px;padding:6px 6px 6px 22px;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:99px;white-space:nowrap;box-shadow:0 6px 30px rgba(40,34,26,.09)}
+.nav .logo{font-weight:700;letter-spacing:.06em;font-size:16px;text-decoration:none;padding-right:16px;margin-right:6px;border-right:1px solid var(--line)}
+.nav nav{display:flex}.nav nav a{padding:10px 12px;font-size:15px;text-decoration:none;color:#3d3a36;border-radius:99px}.nav nav a:hover{color:var(--hot)}
+.bag,.menu{position:relative;width:44px;height:44px;display:grid;place-items:center;border-radius:50%}.bag:hover,.menu:hover{background:var(--pale)}
+.bag b{position:absolute;top:3px;right:1px;min-width:19px;height:19px;padding:0 5px;border-radius:99px;background:var(--hot);color:#fff;font-size:12px;line-height:19px;text-align:center}
+.bag b:empty{display:none}.nav .btn{min-height:44px;padding:0 20px;font-size:15px}.menu{display:none}
+.load{position:absolute;left:28px;right:28px;bottom:0;height:2px;overflow:hidden}.load i{display:block;height:100%;width:0;background:var(--hot);transition:width .3s,opacity .6s}
+@media(max-width:760px){.nav{width:calc(100% - 24px);top:12px;padding-left:18px}.nav .logo{border:0;margin-right:auto}.menu{display:grid}.nav nav{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;background:#fff;border-radius:22px;padding:10px;box-shadow:0 12px 40px rgba(40,34,26,.16)}.nav.open nav{display:flex}.nav nav a{padding:13px 14px;font-size:17px}}
+</style>
+<header class="nav" id="nav">
+  <a class="logo" href="#top">CLEAR IT</a>
+  <nav aria-label="Main"><a href="#blades" data-go=".36">The blades</a><a href="#shave" data-go=".76">The shave</a><a href="#range">The range</a><a href="#guide">Shave guide</a></nav>
+  <button class="menu" id="menu" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 7h14M3 13h14"/></svg></button>
+  <button class="bag" id="bag" aria-label="Open bag"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3.5 7h13l-.8 10.5H4.3zM7 7V5a3 3 0 0 1 6 0v2"/></svg><b id="count"></b></button>
+  <a class="btn" href="#shop">Shop</a>
+  <span class="load" aria-hidden="true"><i id="bar"></i></span>
+</header>
+
+<style>
+#top{height:1000vh;position:relative;background:var(--stone)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#c4c1bb url(img/poster.webp) 50%/cover}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.glow{position:absolute;width:520px;height:520px;margin:-260px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,214,186,.55),transparent);mix-blend-mode:soft-light;pointer-events:none;opacity:0;transition:opacity .5s}
+.cap{position:absolute;z-index:3;pointer-events:none;visibility:hidden;transition:visibility 0s .5s}.cap.on{visibility:visible;transition-delay:0s}.cap.on a,.cap.on button{pointer-events:auto}
+.cap .w{display:inline-block;opacity:0;filter:blur(12px);transform:translateY(.35em);transition:opacity .45s,filter .45s,transform .45s}
+.cap .btn.w{display:inline-flex}.cap .row.w{display:flex}.cap.on .w{opacity:1;filter:none;transform:none;transition-duration:.8s;transition-timing-function:cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i)*55ms)}
+.hero{left:0;right:0;bottom:clamp(26px,4.6vh,54px);text-align:center;padding-inline:20px}
+.hero h1{font-size:clamp(32px,4.1vw,58px)}.hero .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+.hero::before{content:"";position:absolute;z-index:-1;left:50%;bottom:-10%;translate:-50% 0;width:min(900px,120%);height:120%;background:radial-gradient(closest-side,rgba(222,219,213,.92),rgba(222,219,213,.6) 60%,transparent);opacity:0;transition:opacity .6s}.hero.on::before{opacity:1}
+.big{font-size:clamp(38px,5.6vw,86px)}.side p{font-size:clamp(17px,1.35vw,20px);line-height:1.45;margin-top:18px;max-width:23em}
+.split{inset:0;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:26vw;padding-inline:6vw}.split h2{text-align:right}.split p{font-size:clamp(17px,1.35vw,20px);max-width:19em}
+.mid{inset:0;display:grid;place-items:center;text-align:center;color:#fff;text-shadow:0 2px 40px rgba(0,0,0,.75)}
+.low{left:5vw;bottom:7vh;max-width:min(640px,46vw)}.low p{margin-top:16px;font-size:clamp(17px,1.35vw,20px);max-width:23em}.low .btn{margin-top:22px}
+.low::before{content:"";position:absolute;z-index:-1;inset:-90px -140px -140px -160px;background:radial-gradient(closest-side,rgba(255,255,255,.82),rgba(255,255,255,.5) 55%,transparent);opacity:0;transition:opacity .6s}.low.on::before{opacity:1}
+.tags{position:absolute;inset:0;z-index:3;pointer-events:none}.tags svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tags path{fill:none;stroke:var(--ink);stroke-width:1.2}.tags circle{fill:var(--hot);stroke:#fff;stroke-width:2}
+.tag{position:absolute;width:min(270px,23vw);opacity:0;transition:opacity .35s}.tag h3{font-size:clamp(20px,1.9vw,28px);font-weight:600;letter-spacing:-.025em;line-height:1.1}.tag p{font-size:16px;line-height:1.4;color:#45413c;margin-top:5px}
+.tag.l{text-align:right}
+.hint{position:absolute;z-index:3;right:28px;bottom:30px;display:grid;justify-items:center;gap:8px;font-size:14px;transition:opacity .4s}.hint i{width:1px;height:34px;background:linear-gradient(var(--ink) 50%,transparent 50%) 0 -34px/1px 68px;animation:drip 1.8s infinite}@keyframes drip{to{background-position:0 34px}}
+.fade{position:absolute;inset:auto 0 0;height:34%;z-index:2;background:linear-gradient(transparent,#fff);opacity:0}
+@media(max-width:760px),(max-aspect-ratio:3/5){
+ #top{height:850vh}
+ .split{display:block;inset:auto 0 0;padding:90px 22px 34px;background:linear-gradient(transparent,rgba(214,211,205,.93) 42%)}.split h2{text-align:left}.split p{margin-top:12px;max-width:none}
+ .low{left:0;right:0;bottom:0;max-width:none;padding:0 22px 34px}.low::before{inset:-90px 0 0;background:linear-gradient(transparent,rgba(255,255,255,.93) 45%)}
+ .hint{display:none}.hero{bottom:30px}
+ .tag,.tag.l{left:0!important;right:0;top:auto!important;bottom:0;width:auto;text-align:left;padding:70px 22px 34px;background:linear-gradient(transparent,rgba(214,211,205,.95) 45%)}.tag h3{font-size:30px}.tag p{font-size:17px;max-width:24em}
+}
+@media(max-height:560px){.big{font-size:38px}.hero h1{font-size:28px}}
+</style>
+<main>
+<section id="top" aria-label="The Clear It razor">
+ <div class="stage" id="stage">
+  <canvas id="cv" role="img" aria-label="The Clear It razor standing in rippling water. As you scroll it comes apart, then shaves foam from a cheek."></canvas>
+  <div class="glow" id="glow"></div><div class="fade" id="fade"></div>
+  <div class="cap hero" data-in="-1" data-out=".075"><h1 data-w>A close shave, taken seriously.</h1><div class="row w" style="--i:7"><button class="btn" data-add="razor">Add to bag, Rs 1,450</button><a class="btn ghost" href="#blades" data-go=".36">See inside</a></div></div>
+  <div class="cap split" data-in=".112" data-out=".2"><h2 class="big" data-w>Five blades. One pass.</h2><p data-w>A pivoting head keeps every edge flat to your jaw, so the razor does the work and your hand stays light.</p></div>
+  <div class="tags" id="tags"><svg aria-hidden="true"></svg></div>
+  <div class="cap mid" data-in=".518" data-out=".583"><h2 class="big" data-w>Now watch it work.</h2></div>
+  <div class="cap low" data-in=".632" data-out=".715"><h2 class="big" data-w>Stubble pulls. Skin feels it.</h2><p data-w>Foam softens the hair first, so the blade cuts instead of tugging.</p></div>
+  <div class="cap low" data-in=".745" data-out=".84"><h2 class="big" data-w>One light stroke.</h2><p data-w>Go with the grain. Don’t press. Rinse, then move to the next strip.</p></div>
+  <div class="cap low" data-in=".885" data-out="2"><h2 class="big" data-w>Foam off. Face clear.</h2><a class="btn w" style="--i:5" href="#shop">Shop the razor</a></div>
+  <div class="hint" id="hint">Scroll<i></i></div>
+ </div>
+</section>
+
+<style>
+#shop{scroll-margin-top:-20px;padding:clamp(70px,10vw,140px) 0;position:relative;background:#fff}
+.buy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}.buy img{border-radius:22px}
+.buy h2{font-size:clamp(42px,5.6vw,80px)}.buy .lead{font-size:20px;color:var(--mute);margin-top:16px;max-width:26em}.price{font-size:32px;font-weight:600;letter-spacing:-.02em;margin:22px 0}
+dl{margin:0 0 28px;border-top:1px solid var(--line)}dl div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}dt{color:var(--mute)}dd{margin:0;font-weight:500}
+.act{display:flex;gap:12px;flex-wrap:wrap}.step{display:flex;align-items:center;border:1px solid var(--line);border-radius:99px}.step button{width:48px;height:48px;font-size:20px}.step output{min-width:22px;text-align:center;font-weight:600}.act .btn{flex:1 1 200px}
+.note{font-size:14px;color:var(--mute);margin-top:16px}
+@media(max-width:760px){.buy{grid-template-columns:minmax(0,1fr)}.buy img{aspect-ratio:4/5;object-fit:cover}}
+</style>
+<section id="shop"><div class="wrap buy">
+ <img src="img/razor.webp" width="900" height="1125" alt="Clear It razor with five-blade head, black handle and orange ring">
+ <div><h2>Clear It Razor</h2><p class="lead">A weighty five-blade razor with a pivoting head and a ribbed grip that holds when it’s wet.</p><p class="price">Rs 1,450</p>
+ <dl><div><dt>Blades</dt><dd>Five, stainless steel</dd></div><div><dt>Head</dt><dd>Pivots, with rubber guard and glide strip</dd></div><div><dt>Handle</dt><dd>Metal neck, rubber grip</dd></div><div><dt>In the box</dt><dd>Razor and two heads</dd></div></dl>
+ <div class="act"><div class="step"><button id="less" aria-label="One less">−</button><output id="qty">1</output><button id="more" aria-label="One more">+</button></div><button class="btn" id="add">Add to bag</button></div>
+ <p class="note">Concept store. Prices and product details are samples.</p></div>
+</div></section>
+
+<style>
+#range{background:var(--pale);padding:clamp(70px,9vw,130px) 0}
+#range h2{font-size:clamp(40px,6vw,88px);max-width:11em}#range .top{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:end;margin-bottom:clamp(28px,4vw,56px)}#range .top p{max-width:22em;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.it{position:relative;border-radius:20px;overflow:hidden;background:#fff;display:grid;grid-template-rows:auto 1fr}.it img{aspect-ratio:4/5;object-fit:cover;object-position:50% 60%;clip-path:inset(0);transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}.it:hover img{transform:scale(1.045)}
+.it div{padding:18px 20px 20px;background:#fff;display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:start;align-content:start}
+.it h3{font-size:23px;font-weight:600;letter-spacing:-.025em;line-height:1.15}.it p{font-size:16px;color:#45413c;line-height:1.35}.it span{font-weight:600}
+.it div{position:relative;z-index:1}.plus{grid-column:2;grid-row:1/4;align-self:center;width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;font-size:24px;line-height:1;transition:background .25s}.plus:hover{background:var(--hot)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}.it img{aspect-ratio:1/1.08}}
+</style>
+<section id="range"><div class="wrap"><div class="top"><h2>The rest of the shelf</h2><p>Wash before. Foam during. Balm after. Everything a shave needs, and nothing it doesn’t.</p></div><div class="grid" id="grid"></div></div></section>
+
+<style>
+#wipe{background:var(--hot);color:#fff;position:relative;height:min(86vh,820px);min-height:520px;overflow:hidden;display:grid;place-items:center;text-align:center;user-select:none;-webkit-user-select:none}
+#wipe h2{font-size:clamp(84px,23vw,380px);font-weight:700;letter-spacing:-.065em;line-height:.8;white-space:nowrap}#wipe .in p{font-size:clamp(18px,1.8vw,26px);margin-top:clamp(20px,3vw,44px);font-weight:500}
+#foam{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:none;transition:opacity 1s}
+.head{position:absolute;left:0;top:0;width:150px;height:92px;margin:-46px 0 0 -75px;pointer-events:none;filter:drop-shadow(0 14px 16px rgba(60,20,0,.35))}
+.bar2{position:absolute;left:20px;right:20px;bottom:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}.bar2 span{background:var(--ink);padding:12px 20px;border-radius:99px;font-weight:500}.bar2 .btn{background:#fff;color:var(--ink)}
+</style>
+<section id="wipe" aria-label="Wipe the foam"><div class="in"><h2>CLEAR IT</h2><p>That’s the whole idea.</p></div>
+ <canvas id="foam" aria-hidden="true"></canvas>
+ <svg class="head" id="head" viewBox="0 0 150 92" aria-hidden="true"><rect x="1" y="1" width="148" height="90" rx="17" fill="#1b1c1e"/><rect x="17" y="10" width="116" height="12" rx="4" fill="#f04a12"/><g fill="#d9dbdd"><rect x="21" y="28" width="108" height="4"/><rect x="21" y="37" width="108" height="4"/><rect x="21" y="46" width="108" height="4"/><rect x="21" y="55" width="108" height="4"/><rect x="21" y="64" width="108" height="4"/></g><g fill="#eef0f1"><rect x="13" y="8" width="7" height="76" rx="3"/><rect x="130" y="8" width="7" height="76" rx="3"/></g><path d="M24 76h102M24 80h102M24 84h102" stroke="#3a3c40" stroke-width="2"/></svg>
+ <div class="bar2"><span id="msg" aria-live="polite">Drag the razor to clear the foam</span><button class="btn" id="auto">Shave it for me</button></div>
+</section>
+
+<style>
+#guide{padding:clamp(70px,9vw,130px) 0;background:#fff}#guide .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,6vw,100px)}
+#guide h2{font-size:clamp(40px,5.2vw,76px)}#guide .g>div:first-child p{color:var(--mute);margin-top:18px;max-width:24em}
+ol{list-style:none;margin:0;padding:0}li{padding:24px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:8px 24px}li:last-child{border-bottom:1px solid var(--line)}li h3{font-size:24px;font-weight:600;letter-spacing:-.025em;line-height:1.15}li p{color:#45413c}
+footer{background:var(--ink);color:#f3f1ee;padding:clamp(60px,8vw,110px) 0 34px}footer .hz{font-size:clamp(110px,32vw,500px);font-weight:700;letter-spacing:-.075em;line-height:.74;margin-left:-.04em}
+.ft{display:flex;flex-wrap:wrap;gap:24px 60px;justify-content:space-between;align-items:end;margin-top:clamp(40px,6vw,80px)}.ft p{max-width:24em;color:#bdb8b1}.ft b{color:#fff;font-weight:600}.ft nav{display:flex;flex-wrap:wrap;gap:4px 22px}.ft nav a{padding:10px 0;text-decoration:none}.ft nav a:hover{color:#ff7a4d}
+@media(max-width:760px){#guide .g{grid-template-columns:minmax(0,1fr)}li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="guide"><div class="wrap g"><div><h2>How to shave without the burn</h2><p>Four habits dermatologists recommend, from the <a href="https://www.aad.org/public/everyday-care/skin-care-basics/hair/how-to-shave">American Academy of Dermatology</a>.</p></div>
+<ol><li><h3>Wet it first</h3><p>Shave after a shower. Warm, damp hair is softer, and there’s less oil to clog the blade.</p></li><li><h3>Foam, then wait</h3><p>Cover the area with foam or gel and give it a couple of minutes before you start.</p></li><li><h3>Follow the grain</h3><p>Move in the direction the hair grows, and rinse the blade after every stroke.</p></li><li><h3>Change the head</h3><p>Fit a fresh one after five to seven shaves, and let the razor dry fully in between.</p></li></ol></div></section>
+</main>
+<footer><div class="wrap"><div class="hz" aria-label="HZW">HZW</div><div class="ft"><p><b>Clear It is made by HZW.</b><br>Hamza, Zohaib and Waqas. Three partners, one razor, and a shelf that’s still growing.</p><nav aria-label="Footer"><a href="#shop">Razor</a><a href="#range">Range</a><a href="#guide">Shave guide</a><a href="#top">Back to top</a></nav></div></div></footer>
+
+<style>
+.dw{position:fixed;inset:0;z-index:50;visibility:hidden;transition:visibility 0s .4s}.dw.on{visibility:visible;transition-delay:0s}.dw>i{position:absolute;inset:0;background:rgba(25,24,22,.4);opacity:0;transition:opacity .4s}.dw.on>i{opacity:1}
+.dw aside{position:absolute;inset:0 0 0 auto;width:min(430px,100%);background:#fff;padding:22px;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}.dw.on aside{transform:none}
+.dw header{display:flex;justify-content:space-between;align-items:center}.dw header h2{font-size:32px}.x{width:48px;height:48px;font-size:26px;border-radius:50%}.x:hover{background:var(--pale)}
+#lines{flex:1;overflow:auto;margin:14px 0}.ln{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.ln img{border-radius:10px;aspect-ratio:4/5;object-fit:cover}.ln b{font-weight:600;display:block;line-height:1.25}.ln .step button{width:44px;height:44px}
+.tot{display:flex;justify-content:space-between;font-size:22px;font-weight:600;margin-bottom:14px}.dw .btn{width:100%}.empty{color:var(--mute);padding:30px 0}
+</style>
+<div class="dw" id="dw" role="dialog" aria-modal="true" aria-label="Your bag"><i id="veil"></i><aside><header><h2>Your bag</h2><button class="x" id="x" aria-label="Close bag">×</button></header><div id="lines"></div><div class="tot"><span>Total</span><span id="tot"></span></div><button class="btn" id="pay">Checkout</button><p class="note" id="payn">Delivery is worked out at checkout.</p></aside></div>
+
+<script>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* ---------- products and bag */
+const P={razor:['Clear It Razor','',1450],charcoal:['Charcoal Face Wash','For oily skin and city dust. 100 ml',550],foam:['Shave Foam','Thick foam that stays put. 200 ml',650],refill:['Blade Refills','Four fresh five-blade heads',950],daily:['Daily Fresh Face Wash','Gentle enough for every morning. 100 ml',550],balm:['Aftershave Balm','Calms and moisturises. No sting. 100 ml',750],scrub:['Face Scrub','Fine grains, twice a week. 100 g',600]};
+const rs=n=>'Rs '+n.toLocaleString('en-US');
+$('#grid').innerHTML=Object.keys(P).slice(1).map(k=>`<article class="it"><img src="img/${k}.webp" width="900" height="1125" loading="lazy" alt="${P[k][0]}"><div><h3>${P[k][0]}</h3><p>${P[k][1]}</p><span>${rs(P[k][2])}</span><button class="plus" data-add="${k}" aria-label="Add ${P[k][0]} to bag">+</button></div></article>`).join('');
+let bag={};try{const s=JSON.parse(localStorage.getItem('clearit-bag')||'{}');for(const k in s)if(P[k]&&s[k]>0)bag[k]=Math.min(99,s[k]|0)}catch(e){}
+function draw(){const ks=Object.keys(bag);$('#count').textContent=ks.reduce((a,k)=>a+bag[k],0)||'';
+ $('#lines').innerHTML=ks.length?ks.map(k=>`<div class="ln"><img src="img/${k}.webp" alt=""><div><b>${P[k][0]}</b>${rs(P[k][2]*bag[k])}</div><div class="step"><button data-ch="${k},-1" aria-label="One less ${P[k][0]}">−</button><output>${bag[k]}</output><button data-ch="${k},1" aria-label="One more ${P[k][0]}">+</button></div></div>`).join(''):'<p class="empty">Nothing here yet. The razor is a good place to start.</p>';
+ $('#tot').textContent=rs(ks.reduce((a,k)=>a+bag[k]*P[k][2],0));$('#pay').disabled=!ks.length;$('#pay').style.opacity=ks.length?1:.4;try{localStorage.setItem('clearit-bag',JSON.stringify(bag))}catch(e){}}
+let back;const open=o=>{$('#dw').classList.toggle('on',o);if(o){back=document.activeElement;setTimeout(()=>$('#x').focus(),60)}else back?.focus({preventScroll:true})};
+const add=(k,n=1)=>{bag[k]=clamp((bag[k]||0)+n,0,99);if(!bag[k])delete bag[k];draw()};
+let q=1;const setq=n=>{q=clamp(n,1,20);$('#qty').textContent=q};$('#less').onclick=()=>setq(q-1);$('#more').onclick=()=>setq(q+1);$('#add').onclick=()=>{add('razor',q);setq(1);open(true)};
+$('#bag').onclick=()=>open(true);$('#x').onclick=$('#veil').onclick=()=>open(false);
+$('#pay').onclick=()=>{$('#payn').textContent='This is a concept store, so checkout isn’t connected yet.'};
+addEventListener('keydown',e=>{if(!$('#dw').classList.contains('on'))return;if(e.key==='Escape')open(false);if(e.key==='Tab'){const f=$$('button:not([disabled])',$('#dw')),i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f.at(-1).focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-add]'),c=e.target.closest('[data-ch]'),g=e.target.closest('[data-go]');
+ if(a){add(a.dataset.add);open(true)}if(c){const[k,n]=c.dataset.ch.split(',');add(k,+n)}
+ if(g){e.preventDefault();scrollTo({top:(top_.offsetHeight-innerHeight)*g.dataset.go,behavior:still?'auto':'smooth'})}
+ if(e.target.closest('.nav nav a')){$('#nav').classList.remove('open');$('#menu').setAttribute('aria-expanded',false)}});
+$('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('#nav').classList.toggle('open'));
+draw();
+
+/* ---------- words */
+$$('[data-w]').forEach(el=>{let i=0;const l=el.textContent.trim().split(/\s+/);const s=el.tagName==='P'?.35:1,o=el.tagName==='P'?5:0;el.innerHTML=l.map(w=>`<span class="w" style="--i:${(o+s*i++).toFixed(1)}">${w}</span>`).join(' ')});
+
+/* ---------- the film: sheets of frames, decoded only near the playhead */
+const top_=$('#top'),stage=$('#stage'),cv=$('#cv'),cx=cv.getContext('2d'),NA=90,NB=60,CUT=.58;
+const SETS={d:{w:1280,h:720,c:2,r:3,ox:0,n:25},m:{w:432,h:720,c:4,r:3,ox:424,n:13}};
+let S,W=0,H=0,p=0,target=0,last='';
+function mk(id){const s=SETS[id],per=s.c*s.r;return{...s,id,per,blobs:[],bmp:new Map,busy:new Set,got:0}}
+async function fetchAll(s){const order=[...Array(s.n).keys()];const run=async()=>{while(order.length){const i=order.shift();try{const r=await fetch(`film/${s.id}${String(i).padStart(2,'0')}.webp`);if(!r.ok)throw 0;s.blobs[i]=await r.blob()}catch(e){}s.got++;if(S===s){$('#bar').style.width=s.got/s.n*100+'%';if(s.got===s.n)$('#bar').style.opacity=0;last='';want()}}};await Promise.all([run(),run(),run(),run()])}
+function near(f){return Math.floor(f/S.per)}
+async function decode(s,i){if(i<0||i>=s.n||s.bmp.has(i)||s.busy.has(i)||!s.blobs[i])return;s.busy.add(i);try{const b=await createImageBitmap(s.blobs[i]);s.bmp.set(i,b);last='';kick();
+ const keep=7;if(s.bmp.size>keep){const cur=near(frames()[0]);const far=[...s.bmp.keys()].sort((a,b)=>Math.abs(b-cur)-Math.abs(a-cur))[0];s.bmp.get(far).close();s.bmp.delete(far)}}catch(e){}s.busy.delete(i)}
+function want(){const c=near(frames()[0]);for(const d of[0,1,-1,2,-2])decode(S,c+d)}
+function frames(){ // returns [frame, second frame, mix]
+ if(p<CUT-.0)return[Math.round(p/CUT*(NA-1)),-1,0];
+ const b=NA+Math.round(clamp((p-.6)/.36)*(NB-1)),m=clamp((p-CUT)/.035);return m<1?[NA-1,b,m]:[b,-1,0]}
+function blit(f,al){let i=near(f),b=S.bmp.get(i);if(!b){for(let d=1;d<S.n&&!b;d++)for(const j of[i-d,i+d])if(S.bmp.has(j)&&!b){b=S.bmp.get(j);f=j<i?(j+1)*S.per-1:j*S.per;i=j}if(!b)return false}
+ const k=f-i*S.per,t=fit(f),w=S.w*t.s,h=S.h*t.s,sx=k%S.c*S.w,sy=Math.floor(k/S.c)*S.h;cx.globalAlpha=al;cx.drawImage(b,sx,sy,S.w,S.h,t.x,t.y,w,h);
+ if(t.x>0){ // very wide screens: continue the mist and water by mirroring the frame at its edges
+  for(const X of[t.x+1,t.x+w-1]){cx.save();cx.translate(X*2,0);cx.scale(-1,1);cx.beginPath();if(X<cv.width/2)cx.rect(X,0,X+2,cv.height);else cx.rect(X*2-cv.width-2,0,cv.width-X+3,cv.height);cx.clip();cx.drawImage(b,sx,sy,S.w,S.h,t.x,t.y,w,h);cx.restore()}}
+ if(t.y>1&&al===1)cx.drawImage(cv,0,Math.ceil(t.y)+1,cv.width,2,0,0,cv.width,Math.ceil(t.y)+2);
+ cx.globalAlpha=1;return true}
+/* the cheek opens through the gaps between the blades */
+function slats(f,m){const n=6,h=cv.height/n;cx.save();cx.beginPath();for(let i=0;i<n;i++){const k=clamp(m*1.5-i*.1);cx.rect(0,i*h,cv.width,Math.ceil(h*k*k*(3-2*k))+(k>=1?1:0))}cx.clip();blit(f,1);cx.restore()}
+function fit(f=frames()[0]){const z=1+(still?0:Math.max(0,p-.96)*1.2),cover=Math.max(cv.width/S.w,cv.height/S.h)*z,e=clamp((f-70)/11),tall=cv.height/S.h,s=tall+(cover-tall)*e*e*(3-2*e);return{s,x:(cv.width-S.w*s)/2,y:(cv.height-S.h*s)/2+(S.id==='d'?Math.max(0,80-.085*H)*(cv.height/H)*(1-e*e*(3-2*e)):0)}}
+function size(){W=stage.clientWidth;H=stage.clientHeight;const d=Math.min(devicePixelRatio||1,2);cv.width=W*d;cv.height=H*d;const id=W/H<=.6?'m':'d';if(!S||S.id!==id){S=mk(id);fetchAll(S)}last='';tick()}
+
+/* ---------- part labels that follow the parts */
+const TRACK=[{"strip":[0.541,0.111],"blades":[0.457,0.159],"guard":[0.543,0.203],"frame":[0.447,0.16],"yoke":[0.513,0.225]},{"strip":[0.541,0.111],"blades":[0.457,0.159],"guard":[0.544,0.203],"frame":[0.447,0.16],"yoke":[0.513,0.225]},{"strip":[0.541,0.11],"blades":[0.456,0.158],"guard":[0.544,0.203],"frame":[0.446,0.159],"yoke":[0.513,0.225]},{"strip":[0.541,0.109],"blades":[0.456,0.158],"guard":[0.544,0.202],"frame":[0.446,0.159],"yoke":[0.513,0.225]},{"strip":[0.542,0.108],"blades":[0.456,0.157],"guard":[0.545,0.202],"frame":[0.445,0.158],"yoke":[0.513,0.225]},{"strip":[0.542,0.107],"blades":[0.455,0.156],"guard":[0.546,0.202],"frame":[0.444,0.158],"yoke":[0.513,0.226]},{"strip":[0.543,0.105],"blades":[0.455,0.156],"guard":[0.547,0.202],"frame":[0.444,0.157],"yoke":[0.513,0.226]},{"strip":[0.543,0.103],"blades":[0.454,0.155],"guard":[0.548,0.202],"frame":[0.443,0.156],"yoke":[0.513,0.226]},{"strip":[0.544,0.102],"blades":[0.453,0.154],"guard":[0.549,0.202],"frame":[0.442,0.155],"yoke":[0.513,0.226]},{"strip":[0.544,0.1],"blades":[0.453,0.153],"guard":[0.55,0.202],"frame":[0.441,0.155],"yoke":[0.513,0.227]},{"strip":[0.544,0.098],"blades":[0.452,0.153],"guard":[0.551,0.202],"frame":[0.44,0.154],"yoke":[0.512,0.227]},{"strip":[0.545,0.097],"blades":[0.452,0.152],"guard":[0.552,0.202],"frame":[0.44,0.154],"yoke":[0.512,0.228]},{"strip":[0.545,0.095],"blades":[0.451,0.152],"guard":[0.552,0.202],"frame":[0.439,0.153],"yoke":[0.512,0.229]},{"strip":[0.545,0.094],"blades":[0.451,0.152],"guard":[0.553,0.203],"frame":[0.438,0.153],"yoke":[0.512,0.23]},{"strip":[0.545,0.093],"blades":[0.451,0.152],"guard":[0.554,0.203],"frame":[0.438,0.153],"yoke":[0.512,0.23]},{"strip":[0.546,0.091],"blades":[0.451,0.152],"guard":[0.554,0.203],"frame":[0.438,0.153],"yoke":[0.512,0.231]},{"strip":[0.546,0.091],"blades":[0.45,0.152],"guard":[0.555,0.204],"frame":[0.437,0.153],"yoke":[0.512,0.232]},{"strip":[0.546,0.09],"blades":[0.45,0.152],"guard":[0.555,0.204],"frame":[0.437,0.153],"yoke":[0.512,0.233]},{"strip":[0.546,0.089],"blades":[0.45,0.152],"guard":[0.555,0.204],"frame":[0.437,0.153],"yoke":[0.512,0.233]},{"strip":[0.546,0.089],"blades":[0.45,0.152],"guard":[0.556,0.205],"frame":[0.437,0.153],"yoke":[0.511,0.233]},{"strip":[0.546,0.089],"blades":[0.45,0.152],"guard":[0.556,0.205],"frame":[0.437,0.153],"yoke":[0.511,0.233]},{"strip":[0.546,0.09],"blades":[0.45,0.153],"guard":[0.556,0.206],"frame":[0.437,0.155],"yoke":[0.511,0.235]},{"strip":[0.546,0.093],"blades":[0.45,0.156],"guard":[0.556,0.209],"frame":[0.437,0.158],"yoke":[0.511,0.238]},{"strip":[0.546,0.095],"blades":[0.45,0.16],"guard":[0.556,0.213],"frame":[0.436,0.162],"yoke":[0.512,0.242]},{"strip":[0.546,0.096],"blades":[0.45,0.165],"guard":[0.556,0.218],"frame":[0.436,0.167],"yoke":[0.512,0.247]},{"strip":[0.546,0.096],"blades":[0.449,0.172],"guard":[0.557,0.225],"frame":[0.436,0.173],"yoke":[0.512,0.254]},{"strip":[0.546,0.092],"blades":[0.449,0.179],"guard":[0.557,0.233],"frame":[0.435,0.181],"yoke":[0.512,0.262]},{"strip":[0.546,0.086],"blades":[0.449,0.188],"guard":[0.558,0.241],"frame":[0.435,0.19],"yoke":[0.512,0.271]},{"strip":[0.546,0.078],"blades":[0.448,0.197],"guard":[0.558,0.251],"frame":[0.434,0.2],"yoke":[0.512,0.281]},{"strip":[0.546,0.067],"blades":[0.448,0.207],"guard":[0.559,0.262],"frame":[0.434,0.211],"yoke":[0.512,0.292]},{"strip":[0.546,0.055],"blades":[0.447,0.215],"guard":[0.559,0.274],"frame":[0.433,0.223],"yoke":[0.512,0.305]},{"strip":[0.546,0.042],"blades":[0.446,0.222],"guard":[0.56,0.287],"frame":[0.432,0.236],"yoke":[0.512,0.318]},{"strip":[0.546,0.029],"blades":[0.446,0.227],"guard":[0.561,0.301],"frame":[0.432,0.249],"yoke":[0.512,0.332]},{"strip":[0.546,0.017],"blades":[0.445,0.23],"guard":[0.561,0.316],"frame":[0.431,0.264],"yoke":[0.512,0.347]},{"strip":[0.546,0.007],"blades":[0.444,0.232],"guard":[0.562,0.331],"frame":[0.43,0.28],"yoke":[0.512,0.363]},{"strip":[0.546,-0.001],"blades":[0.444,0.232],"guard":[0.563,0.345],"frame":[0.429,0.296],"yoke":[0.513,0.38]},{"strip":[0.546,-0.005],"blades":[0.443,0.232],"guard":[0.564,0.36],"frame":[0.428,0.313],"yoke":[0.513,0.397]},{"strip":[0.547,-0.005],"blades":[0.442,0.232],"guard":[0.564,0.373],"frame":[0.428,0.331],"yoke":[0.513,0.414]},{"strip":[0.547,-0.001],"blades":[0.441,0.232],"guard":[0.565,0.385],"frame":[0.427,0.35],"yoke":[0.513,0.432]},{"strip":[0.547,0.007],"blades":[0.44,0.232],"guard":[0.566,0.397],"frame":[0.426,0.371],"yoke":[0.513,0.452]},{"strip":[0.548,0.018],"blades":[0.439,0.235],"guard":[0.567,0.407],"frame":[0.426,0.394],"yoke":[0.513,0.472]},{"strip":[0.548,0.031],"blades":[0.439,0.239],"guard":[0.568,0.417],"frame":[0.425,0.419],"yoke":[0.513,0.495]},{"strip":[0.548,0.044],"blades":[0.438,0.245],"guard":[0.568,0.426],"frame":[0.425,0.446],"yoke":[0.513,0.521]},{"strip":[0.549,0.057],"blades":[0.437,0.254],"guard":[0.569,0.435],"frame":[0.425,0.474],"yoke":[0.513,0.549]},{"strip":[0.549,0.069],"blades":[0.437,0.265],"guard":[0.57,0.443],"frame":[0.425,0.503],"yoke":[0.513,0.578]},{"strip":[0.55,0.081],"blades":[0.436,0.278],"guard":[0.571,0.451],"frame":[0.425,0.531],"yoke":[0.514,0.61]},{"strip":[0.55,0.092],"blades":[0.435,0.291],"guard":[0.571,0.459],"frame":[0.426,0.56],"yoke":[0.514,0.641]},{"strip":[0.55,0.103],"blades":[0.435,0.303],"guard":[0.572,0.468],"frame":[0.426,0.587],"yoke":[0.514,0.673]},{"strip":[0.551,0.112],"blades":[0.435,0.315],"guard":[0.572,0.475],"frame":[0.426,0.612],"yoke":[0.514,0.703]},{"strip":[0.551,0.12],"blades":[0.434,0.325],"guard":[0.573,0.483],"frame":[0.427,0.633],"yoke":[0.514,0.731]},{"strip":[0.551,0.127],"blades":[0.434,0.333],"guard":[0.573,0.491],"frame":[0.427,0.652],"yoke":[0.514,0.756]},{"strip":[0.551,0.133],"blades":[0.434,0.34],"guard":[0.573,0.497],"frame":[0.427,0.666],"yoke":[0.514,0.777]},{"strip":[0.551,0.136],"blades":[0.434,0.344],"guard":[0.573,0.501],"frame":[0.427,0.676],"yoke":[0.514,0.794]},{"strip":[0.551,0.138],"blades":[0.433,0.346],"guard":[0.574,0.503],"frame":[0.427,0.681],"yoke":[0.514,0.805]},{"strip":[0.551,0.138],"blades":[0.433,0.346],"guard":[0.574,0.504],"frame":[0.427,0.683],"yoke":[0.514,0.811]},{"strip":[0.552,0.138],"blades":[0.433,0.346],"guard":[0.574,0.504],"frame":[0.427,0.683],"yoke":[0.514,0.815]},{"strip":[0.552,0.138],"blades":[0.433,0.346],"guard":[0.574,0.504],"frame":[0.427,0.683],"yoke":[0.514,0.817]},{"strip":[0.553,0.137],"blades":[0.432,0.345],"guard":[0.574,0.505],"frame":[0.426,0.683],"yoke":[0.514,0.818]},{"strip":[0.554,0.137],"blades":[0.432,0.344],"guard":[0.575,0.505],"frame":[0.425,0.683],"yoke":[0.515,0.819]},{"strip":[0.555,0.136],"blades":[0.431,0.343],"guard":[0.575,0.506],"frame":[0.424,0.682],"yoke":[0.515,0.82]},{"strip":[0.556,0.136],"blades":[0.43,0.342],"guard":[0.576,0.506],"frame":[0.422,0.682],"yoke":[0.515,0.821]},{"strip":[0.557,0.135],"blades":[0.43,0.341],"guard":[0.576,0.507],"frame":[0.421,0.682],"yoke":[0.516,0.822]},{"strip":[0.558,0.134],"blades":[0.429,0.34],"guard":[0.577,0.508],"frame":[0.42,0.681],"yoke":[0.516,0.824]},{"strip":[0.559,0.134],"blades":[0.428,0.339],"guard":[0.577,0.508],"frame":[0.419,0.681],"yoke":[0.517,0.825]},{"strip":[0.56,0.133],"blades":[0.428,0.338],"guard":[0.577,0.509],"frame":[0.417,0.68],"yoke":[0.517,0.827]},{"strip":[0.561,0.132],"blades":[0.427,0.337],"guard":[0.578,0.51],"frame":[0.416,0.68],"yoke":[0.518,0.828]},{"strip":[0.562,0.131],"blades":[0.426,0.336],"guard":[0.578,0.51],"frame":[0.415,0.68],"yoke":[0.518,0.829]},{"strip":[0.564,0.131],"blades":[0.426,0.335],"guard":[0.578,0.511],"frame":[0.414,0.679],"yoke":[0.518,0.831]},{"strip":[0.564,0.13],"blades":[0.425,0.334],"guard":[0.579,0.511],"frame":[0.413,0.679],"yoke":[0.519,0.832]},{"strip":[0.565,0.13],"blades":[0.425,0.333],"guard":[0.579,0.512],"frame":[0.412,0.679],"yoke":[0.519,0.833]},{"strip":[0.566,0.129],"blades":[0.425,0.332],"guard":[0.579,0.512],"frame":[0.412,0.679],"yoke":[0.519,0.834]},{"strip":[0.566,0.129],"blades":[0.425,0.332],"guard":[0.579,0.513],"frame":[0.411,0.678],"yoke":[0.519,0.834]},{"strip":[0.566,0.136],"blades":[0.424,0.337],"guard":[0.579,0.515],"frame":[0.411,0.675],"yoke":[0.519,0.83]},{"strip":[0.567,0.156],"blades":[0.424,0.349],"guard":[0.579,0.521],"frame":[0.411,0.666],"yoke":[0.519,0.819]},{"strip":[0.569,0.181],"blades":[0.423,0.367],"guard":[0.581,0.531],"frame":[0.408,0.655],"yoke":[0.52,0.805]},{"strip":[0.573,0.208],"blades":[0.418,0.388],"guard":[0.585,0.547],"frame":[0.401,0.642],"yoke":[0.521,0.794]},{"strip":[0.581,0.237],"blades":[0.41,0.413],"guard":[0.593,0.567],"frame":[0.391,0.627],"yoke":[0.523,0.784]},{"strip":[0.592,0.269],"blades":[0.398,0.443],"guard":[0.605,0.594],"frame":[0.375,0.61],"yoke":[0.526,0.776]},{"strip":[0.607,0.3],"blades":[0.382,0.474],"guard":[0.621,0.626],"frame":[0.355,0.59],"yoke":[0.53,0.771]},{"strip":[0.625,0.324],"blades":[0.361,0.504],"guard":[0.641,0.662],"frame":[0.329,0.571],"yoke":[0.535,0.774]},{"strip":[0.649,0.333],"blades":[0.335,0.527],"guard":[0.666,0.7],"frame":[0.296,0.554],"yoke":[0.542,0.788]},{"strip":[0.678,0.317],"blades":[0.304,0.537],"guard":[0.698,0.738],"frame":[0.258,0.544],"yoke":[0.551,0.82]},{"strip":[0.712,0.276],"blades":[0.267,0.535],"guard":[0.735,0.775],"frame":[0.212,0.539],"yoke":[0.561,0.868]},{"strip":[0.751,0.225],"blades":[0.225,0.528],"guard":[0.778,0.814],"frame":[0.161,0.533],"yoke":[0.573,0.923]},{"strip":[0.795,0.166],"blades":[0.18,0.519],"guard":[0.826,0.856],"frame":[0.107,0.524],"yoke":[0.586,0.981]},{"strip":[0.84,0.105],"blades":[0.134,0.507],"guard":[0.876,0.898],"frame":[0.051,0.514],"yoke":[0.6,1.038]},{"strip":[0.883,0.044],"blades":[0.091,0.495],"guard":[0.924,0.937],"frame":[0.0,0.503],"yoke":[0.613,1.092]},{"strip":[0.919,-0.008],"blades":[0.056,0.484],"guard":[0.966,0.969],"frame":[-0.043,0.492],"yoke":[0.625,1.136]},{"strip":[0.945,-0.044],"blades":[0.032,0.476],"guard":[0.995,0.991],"frame":[-0.071,0.485],"yoke":[0.632,1.166]},{"strip":[0.954,-0.057],"blades":[0.023,0.473],"guard":[1.006,0.999],"frame":[-0.082,0.482],"yoke":[0.635,1.177]}];
+const T=[['strip','r','Glide strip','Wets and smooths the last touch.'],['blades','l','Five steel blades','Spaced so each takes a little, not all at once.'],['guard','r','Rubber guard','Lifts the hair just before the blades arrive.'],['frame','l','Open frame','Water runs through, so it rinses fast.'],['yoke','r','Pivot neck','Keeps the head flat along jaw and chin.']];
+$('#tags').insertAdjacentHTML('beforeend',T.map(t=>`<div class="tag ${t[1]}"><h3>${t[2]}</h3><p>${t[3]}</p></div>`).join(''));
+const sv=$('#tags svg'),tg=$$('.tag');sv.innerHTML=T.map(()=>'<g><path/><circle r="5"/></g>').join('');const gs=$$('g',sv);
+const caps=$$('.cap'),phone=matchMedia('(max-width:760px),(max-aspect-ratio:3/5)');
+function labels(){const on=p>.325&&p<.462;if(!on){tg.forEach(e=>e.style.opacity=0);gs.forEach(e=>e.style.opacity=0);return}
+ const f=clamp(p/CUT*(NA-1),0,NA-1),a=Math.floor(f),A=TRACK[a],B=TRACK[Math.min(a+1,NA-1)],k=f-a,t=fit(),d=cv.width/W,ph=phone.matches,act=Math.min(4,Math.floor((p-.325)/.137*5));
+ T.forEach((q,i)=>{const X=(A[q[0]][0]*(1-k)+B[q[0]][0]*k),Y=(A[q[0]][1]*(1-k)+B[q[0]][1]*k),x=((X*1280-S.ox)*t.s+t.x)/d,y=(Y*720*t.s+t.y)/d,o=ph?+(i===act):clamp((p-.325-i*.007)/.018)*clamp((.462-p)/.015);
+  tg[i].style.opacity=o;gs[i].style.opacity=o;const c=gs[i].children[1];c.setAttribute('cx',x);c.setAttribute('cy',y);
+  if(ph){gs[i].children[0].setAttribute('d','');return}
+  const L=q[1]==='l',w=tg[i].offsetWidth,ex=L?Math.max(w+30,W*.31):Math.min(W-w-30,W*.69),ey=clamp(y,96,H-90);gs[i].children[0].setAttribute('d',`M${x} ${y}L${ex+(L?70:-70)} ${ey}H${ex}`);
+  tg[i].style.left=(L?ex-w-14:ex+14)+'px';tg[i].style.top=ey-16+'px'})}
+
+/* ---------- loop */
+let run=false;
+function tick(){const R=top_.offsetHeight-innerHeight;target=clamp(scrollY/R);const over=clamp((scrollY-R)/innerHeight);
+ p+=(target-p)*(still?1:.16);if(Math.abs(target-p)<.0002)p=target;
+ const fr=frames(),key=fr.join()+(p>.96?p:'')+cv.width;if(key!==last&&S){if(blit(fr[0],1)){if(fr[1]>=0)slats(fr[1],fr[2]);last=key}want()}
+ caps.forEach(c=>c.classList.toggle('on',p>=+c.dataset.in&&p<+c.dataset.out));labels();
+ $('#hint').style.opacity=p<.02?1:0;cv.style.filter=over>0&&!still?`blur(${over*22}px)`:'';$('#fade').style.opacity=clamp(over*3);
+ return p!==target}
+function kick(){if(!run){run=true;requestAnimationFrame(function f(){if(tick())requestAnimationFrame(f);else run=false})}}
+addEventListener('scroll',kick,{passive:true});new ResizeObserver(size).observe(stage);size();
+stage.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){const g=$('#glow');g.style.opacity=1;g.style.left=e.clientX+'px';g.style.top=e.clientY+'px'}},{passive:true});
+stage.addEventListener('pointerleave',()=>$('#glow').style.opacity=0);
+
+/* ---------- wipe the foam */
+const fm=$('#foam'),fx=fm.getContext('2d',{willReadFrequently:true}),hd=$('#head'),wp=$('#wipe');let fw,fh,ox,oy,strokes=0,done=false,first=true;
+function lather(){fw=wp.clientWidth;fh=wp.clientHeight;const d=Math.min(devicePixelRatio||1,1.5);fm.width=fw*d;fm.height=fh*d;fx.setTransform(d,0,0,d,0,0);fx.globalCompositeOperation='source-over';fx.fillStyle='#f1efec';fx.fillRect(0,0,fw,fh);
+ let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;
+ for(let i=0;i<fw*fh/900;i++){const x=r()*fw,y=r()*fh,R=12+r()*r()*85,g=fx.createRadialGradient(x-R*.3,y-R*.4,0,x,y,R);g.addColorStop(0,'rgba(255,255,255,.95)');g.addColorStop(.65,'rgba(250,249,247,.5)');g.addColorStop(1,'rgba(205,199,192,0)');fx.fillStyle=g;fx.beginPath();fx.arc(x,y,R,0,7);fx.fill();if(i%3===0){fx.strokeStyle='rgba(176,168,159,.22)';fx.lineWidth=2;fx.beginPath();fx.arc(x,y,R*.8,.3,1.9);fx.stroke()}}
+ for(let i=0;i<fw*fh/260;i++){fx.fillStyle=r()>.5?'rgba(150,142,133,.2)':'rgba(255,255,255,.9)';fx.beginPath();fx.arc(r()*fw,r()*fh,.6+r()*1.8,0,7);fx.fill()}
+ fx.globalCompositeOperation='destination-out';done=false;fm.style.opacity=1;rest()}
+const park=(x,y,a=0)=>{hd.style.transform=`translate(${x}px,${y}px) rotate(${a}deg)`};function rest(){park(fw*.5,fh*.2,-8)}
+function wipe(x0,y0,x,y){const n=Math.ceil(Math.hypot(x-x0,y-y0)/6)||1;fx.fillStyle='#000';for(let i=0;i<=n;i++){const X=x0+(x-x0)*i/n,Y=y0+(y-y0)*i/n;fx.beginPath();fx.roundRect(X-66,Y-40,132,80,14);fx.fill()}park(x,y,clamp((x-x0)*.6,-10,10))}
+function judge(){if(done)return;const d=fx.getImageData(0,0,fm.width,fm.height).data;let c=0,t=0;for(let i=3;i<d.length;i+=4*97){t++;if(d[i]<40)c++}if(c/t>.5){done=true;fm.style.opacity=0;$('#msg').textContent=strokes?`Clean. That took ${strokes} ${strokes===1?'stroke':'strokes'}.`:'Clean.';$('#auto').textContent='Lather up again';setTimeout(rest,300)}}
+fm.addEventListener('pointermove',e=>{if(done||auto)return;const b=wp.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;if(ox===undefined){ox=x;oy=y}if(e.pointerType==='mouse'||e.buttons)wipe(ox,oy,x,y);if(Math.hypot(x-ox,y-oy)>0){const s=Math.sign(x-ox);if(s&&s!==fm.dir){fm.dir=s;strokes++}}ox=x;oy=y;clearTimeout(fm.t);fm.t=setTimeout(judge,120)});
+for(const v of['pointerleave','pointerup','pointercancel'])fm.addEventListener(v,()=>{ox=undefined;judge()});
+let auto=false;$('#auto').onclick=()=>{if(auto)return;if(done){strokes=0;fm.dir=0;lather();$('#msg').textContent='Drag the razor to clear the foam';$('#auto').textContent='Shave it for me';return}
+ if(still){strokes=0;fx.clearRect(0,0,fw,fh);fx.fillRect(0,0,fw,fh);judge();return}
+ auto=true;strokes=0;const rows=Math.ceil(fh/74);let r=0,x=-80,dir=1;(function go(){const y=r*74+40,nx=x+dir*Math.max(26,fw/26);wipe(x,y,nx,y);x=nx;if(x>fw+80||x<-80){r++;strokes++;dir*=-1;x=dir>0?-80:fw+80}if(r<rows)requestAnimationFrame(go);else{auto=false;judge()}})()};
+let lw=0;new ResizeObserver(()=>{if(wp.clientWidth!==lw){lw=wp.clientWidth;lather()}}).observe(wp);
+}</script>
+</body></html>
